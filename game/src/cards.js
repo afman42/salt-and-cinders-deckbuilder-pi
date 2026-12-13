@@ -16,7 +16,7 @@ export const CARDS = [
  make('weave','Pearlweave','power','uncommon',1,'ward','Gain {dexterity} Dexterity for this battle.',{dexterity:2},{dexterity:1}),
  make('salvage','Salvage','skill','common',0,'ink','Discard your oldest other card. Draw {draw}.', {discard:1,draw:2},{draw:1}),
  make('shard','Glass Testament','attack','uncommon',0,'blade','Deal {damage} damage. Exhaust.',{damage:10},{damage:5},{exhaust:true}),
- make('lantern','Lantern Guard','skill','uncommon',2,'ward','Gain {block} Block. Retain this card.',{block:15},{block:5},{retain:true}),
+ make('lantern','Lantern Guard','skill','uncommon',2,'ward','Gain {block} Block. Retain this card.',{block:16},{block:5},{retain:true}),
  make('mend','Saltstitch','skill','uncommon',1,'tide','Heal {heal} HP. Exhaust.',{heal:6},{heal:3},{exhaust:true}),
  make('furnace','Pocket Furnace','power','rare',2,'fire','At turn start, apply {aura} Burn to ALL foes.',{aura:3},{aura:2}),
  make('echo','Echo of Embers','attack','uncommon',1,'fire','Deal {damage} damage three times.',{damage:3,hits:3},{damage:1}),
